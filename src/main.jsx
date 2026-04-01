@@ -8,6 +8,9 @@ import SandboxColorPage from './pages/SandboxColorPage.jsx'
 import SandboxHooksPage from './pages/SandboxHooksPage.jsx'
 import SandboxLayoutPage from './pages/SandboxLayoutPage.jsx'
 import SandboxPage from './pages/SandboxPage.jsx'
+import FetchingAxiosPage from './pages/fetching/FetchingAxiosPage.jsx'
+import FetchingNativePage from './pages/fetching/FetchingNativePage.jsx'
+import SandboxFetchingPage from './pages/fetching/SandboxFetchingPage.jsx'
 import HooksEffectDependencyPage from './pages/hooks/HooksEffectDependencyPage.jsx'
 import HooksEffectMountPage from './pages/hooks/HooksEffectMountPage.jsx'
 import HooksInputStatePage from './pages/hooks/HooksInputStatePage.jsx'
@@ -22,6 +25,9 @@ createRoot(document.getElementById('root')).render(
         <Route path="/" element={<App />} />
         <Route path="/sandbox" element={<SandboxPage />} />
         <Route path="/sandbox/button" element={<SandboxButtonPage />} />
+        <Route path="/sandbox/fetching" element={<SandboxFetchingPage />} />
+        <Route path="/sandbox/fetching/fetch-api" element={<FetchingNativePage />} />
+        <Route path="/sandbox/fetching/axios" element={<FetchingAxiosPage />} />
         <Route path="/sandbox/hooks" element={<SandboxHooksPage />} />
         <Route path="/sandbox/hooks/input-state" element={<HooksInputStatePage />} />
         <Route path="/sandbox/hooks/like-toggle" element={<HooksLikeTogglePage />} />
